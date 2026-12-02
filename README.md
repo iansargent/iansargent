@@ -28,4 +28,4 @@ Outside of data, I enjoy exploring the history of mathematics and statistics, es
 
 ## Portfolio
 
-* **Portfolio**: [https://www.linkedin.com/in/ian-sargent/](https://iansargent.github.io/portfolio/)
+* **Portfolio**: https://iansargent.github.io/portfolio/
